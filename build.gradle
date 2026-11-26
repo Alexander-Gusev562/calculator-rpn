@@ -1,0 +1,48 @@
+plugins {
+    id 'java'
+    id 'application'
+    id 'checkstyle'
+    id 'com.diffplug.spotless' version '6.25.0'
+}
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    implementation 'com.google.guava:guava:28.1-jre'
+
+    testImplementation 'org.junit.jupiter:junit-jupiter-api:5.5.2'
+    testRuntimeOnly 'org.junit.jupiter:junit-jupiter-engine:5.5.2'
+
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher:1.5.2'
+}
+
+application {
+    mainClass = 'my.calculator.Calc'
+}
+
+test {
+    useJUnitPlatform()
+}
+
+run {
+    standardInput = System.in
+}
+
+checkstyle {
+    toolVersion = '10.17.0'
+    config = resources.text.fromArchiveEntry(
+        configurations.checkstyle.find { it.name.contains('checkstyle') },
+        'google_checks.xml'
+    )
+}
+
+spotless {
+    java {
+        googleJavaFormat()
+        removeUnusedImports()
+        trimTrailingWhitespace()
+        endWithNewline()
+    }
+}

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="my.calculator.ParserTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-11-13T10:21:10.359Z" hostname="FRITOS" time="0.015">
+  <properties/>
+  <testcase name="syntaxErrorUnexpectedToken()" classname="my.calculator.ParserTest" time="0.002"/>
+  <testcase name="getCorrectRPN()" classname="my.calculator.ParserTest" time="0.001"/>
+  <testcase name="emptyListOfTokens()" classname="my.calculator.ParserTest" time="0.001"/>
+  <testcase name="syntaxErrorMissingToken()" classname="my.calculator.ParserTest" time="0.002"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

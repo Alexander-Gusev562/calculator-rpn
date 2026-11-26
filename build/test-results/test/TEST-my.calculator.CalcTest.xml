@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="my.calculator.CalcTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-11-13T10:21:10.215Z" hostname="FRITOS" time="0.098">
+  <properties/>
+  <testcase name="checkIntegerResult()" classname="my.calculator.CalcTest" time="0.053"/>
+  <testcase name="checkZeroDevision()" classname="my.calculator.CalcTest" time="0.006"/>
+  <testcase name="checkFractionResult()" classname="my.calculator.CalcTest" time="0.002"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
