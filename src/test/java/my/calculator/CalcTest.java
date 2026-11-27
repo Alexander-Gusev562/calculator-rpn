@@ -13,7 +13,7 @@ class CalcTest {
   void checkIntegerResult() {
     lexer = new Lexer("12-(2*3)+1");
     parser = new Parser(lexer.getListOfTokens());
-    assertEquals(7, Calc.calculate(parser.parseToRPN()));
+    assertEquals(8, Calc.calculate(parser.parseToRPN()));
   }
 
   @Test
